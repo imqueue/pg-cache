@@ -45,9 +45,9 @@
   },
   "homepage": "https://imqueue.org/",
   "dependencies": {
-    "@imqueue/pg-pubsub": "^3.0.11",
-    "@imqueue/rpc": "^3.12.2",
-    "@imqueue/tag-cache": "^3.0.16",
+    "@imqueue/pg-pubsub": "^3.0.12",
+    "@imqueue/rpc": "^3.14.1",
+    "@imqueue/tag-cache": "^3.0.17",
     "pg": "^8.22.0",
     "sequelize": "^6.37.8",
     "sequelize-typescript": "^2.1.6"
